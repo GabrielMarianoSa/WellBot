@@ -1,0 +1,951 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WellBot | Saúde Mental Corporativa com IA</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="wellbot.css" />
+  </head>
+  <body>
+    <div class="bg-grid"></div>
+    <div class="bg-radial"></div>
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+    <div id="mouse-glow"></div>
+    <div id="cursor-dot"></div>
+    <div id="cursor-ring"></div>
+
+    <!-- NAV -->
+    <nav>
+      <div class="logo">
+        <div class="logo-icon">W</div>
+        WellBot
+      </div>
+      <div class="nav-links">
+        <a href="#robot-section">W-1</a>
+        <a href="#law">Lei 2026</a>
+        <a href="#features">Recursos</a>
+        <a href="#testimonials">Depoimentos</a>
+        <a href="#pricing">Planos</a>
+      </div>
+      <button class="nav-cta" onclick="openDemo()">Demo gratuita</button>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-eyebrow">
+        <span class="hero-eyebrow-dot"></span>
+        Conforme a Lei de Saúde Mental 2026
+      </div>
+      <h1 class="hero-h1">
+        IA que cuida da<br />
+        <span class="grad-text">saúde mental</span><br />
+        da sua equipe
+      </h1>
+      <p class="hero-sub">
+        WellBot monitora o bem-estar emocional dos seus colaboradores em tempo
+        real, gera relatórios automáticos e antecipa crises antes que elas
+        aconteçam.
+      </p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="openDemo()">
+          Começar grátis agora
+        </button>
+        <button class="btn-outline" onclick="openDemo()">
+          Ver demonstração
+        </button>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat-card">
+          <div class="stat-num">98%</div>
+          <div class="stat-label">Satisfação das equipes</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">+2.400</div>
+          <div class="stat-label">Empresas ativas</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">-62%</div>
+          <div class="stat-label">Absenteísmo por burnout</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">24/7</div>
+          <div class="stat-label">Monitoramento contínuo</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUSTED BY -->
+    <div id="trusted">
+      <div class="trusted-label">
+        Usada por equipes de RH das maiores empresas do Brasil
+      </div>
+      <div class="trusted-carousel">
+        <div class="trusted-track">
+          <span>TOTVS</span>
+          <span>Votorantim</span>
+          <span>Itaú</span>
+          <span>Ambev</span>
+          <span>Magazine Luiza</span>
+          <span>Embraer</span>
+          <span>Vale</span>
+          <span>Bradesco</span>
+          <span>TOTVS</span>
+          <span>Votorantim</span>
+          <span>Itaú</span>
+          <span>Ambev</span>
+          <span>Magazine Luiza</span>
+          <span>Embraer</span>
+          <span>Vale</span>
+          <span>Bradesco</span>
+          <span>TOTVS</span>
+          <span>Votorantim</span>
+          <span>Itaú</span>
+          <span>Ambev</span>
+          <span>Magazine Luiza</span>
+          <span>Embraer</span>
+          <span>Vale</span>
+          <span>Bradesco</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ROBOT SECTION -->
+    <section id="robot-section">
+      <div class="robot-wrap">
+        <div class="robot-info reveal">
+          <div class="section-eyebrow">Agente W-1</div>
+          <h2>
+            Conheça o <span class="accent">W-1</span>,<br />seu agente de
+            bem-estar
+          </h2>
+          <p>
+            O W-1 analisa padrões de comunicação, carga de trabalho e sinais
+            comportamentais para mapear o estado emocional de cada colaborador
+            de forma ética, anônima e em tempo real.
+          </p>
+          <div class="cap-list">
+            <div class="cap-item">
+              <div class="cap-icon">🧠</div>
+              <div class="cap-text">
+                <strong>Processamento de linguagem natural</strong>
+                <span
+                  >Detecta sinais emocionais em textos e interações do dia a
+                  dia</span
+                >
+              </div>
+            </div>
+            <div class="cap-item">
+              <div class="cap-icon">🔒</div>
+              <div class="cap-text">
+                <strong>100% anônimo e LGPD</strong>
+                <span
+                  >Dados nunca vinculados a indivíduos, apenas tendências
+                  agregadas</span
+                >
+              </div>
+            </div>
+            <div class="cap-item">
+              <div class="cap-icon">⚡</div>
+              <div class="cap-text">
+                <strong>Alertas em tempo real</strong>
+                <span>Notifica gestores antes que uma crise se agrave</span>
+              </div>
+            </div>
+          </div>
+          <div class="color-picker-wrap">
+            <div class="picker-title">Personalizar cor do W-1</div>
+            <div class="color-swatches" id="swatches"></div>
+          </div>
+          <div class="drag-hint">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <path d="M15 15l6 6m-6-6l6-6m-6 6H9m-6 0h6" />
+            </svg>
+            Arraste para girar o robô
+          </div>
+        </div>
+        <div id="robot-canvas-wrap">
+          <div class="robot-canvas-bg"></div>
+          <div id="speech-bubble">
+            Heeey! Para de me girar, assim eu fico tonto!
+          </div>
+          <canvas id="robot-canvas" width="440" height="500"></canvas>
+          <div id="assembly-bar"><div id="assembly-fill"></div></div>
+          <div class="assembly-label" id="assembly-label">
+            Role para montar o W-1
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAW -->
+    <section id="law">
+      <div class="law-inner reveal">
+        <div class="law-alert-badge">Alerta Regulatório</div>
+        <h2 class="section-title">
+          A Lei de Saúde Mental<br />entra em vigor em
+          <span class="accent">2026</span>
+        </h2>
+        <p class="section-sub">
+          A nova regulamentação obriga empresas com mais de 50 colaboradores a
+          implementar programas ativos de monitoramento e suporte à saúde
+          mental. Não se adequar pode resultar em multas e processos
+          trabalhistas.
+        </p>
+        <div class="law-cards">
+          <div class="law-card reveal reveal-delay-1">
+            <div class="law-i">📋</div>
+            <h3>Relatórios obrigatórios</h3>
+            <p>
+              A lei exige documentação periódica do estado de saúde mental da
+              equipe. O WellBot gera esses relatórios automaticamente, com
+              conformidade garantida.
+            </p>
+          </div>
+          <div class="law-card reveal reveal-delay-2">
+            <div class="law-i">🛡️</div>
+            <h3>Proteção jurídica</h3>
+            <p>
+              Empresas com monitoramento ativo têm proteção adicional em
+              processos trabalhistas relacionados a burnout, assédio e
+              afastamentos por saúde mental.
+            </p>
+          </div>
+          <div class="law-card reveal reveal-delay-3">
+            <div class="law-i">🚨</div>
+            <h3>Multas até R$ 500 mil</h3>
+            <p>
+              O não cumprimento pode gerar multas pesadas, danos à reputação e
+              ações coletivas. Estar em conformidade protege sua empresa e seus
+              colaboradores.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features">
+      <div class="features-header reveal">
+        <div class="section-eyebrow">Recursos</div>
+        <h2 class="section-title">
+          Tudo o que você precisa para<br /><span class="accent"
+            >cuidar de quem</span
+          >
+          importa
+        </h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="f-icon-wrap">🧠</div>
+          <div class="f-title">Análise emocional com IA</div>
+          <div class="f-desc">
+            Processamento de linguagem natural detecta sinais de estresse,
+            ansiedade e burnout nas interações do dia a dia de forma anônima e
+            ética.
+          </div>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="f-icon-wrap">📊</div>
+          <div class="f-title">Dashboard em tempo real</div>
+          <div class="f-desc">
+            Painel executivo com indicadores por time, departamento e empresa.
+            Identifique gargalos emocionais antes que se tornem crises.
+          </div>
+        </div>
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="f-icon-wrap">📝</div>
+          <div class="f-title">Relatórios de compliance</div>
+          <div class="f-desc">
+            Documentação mensal e trimestral gerada automaticamente, pronta para
+            auditoria e conformidade com a legislação de 2026.
+          </div>
+        </div>
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="f-icon-wrap">🔔</div>
+          <div class="f-title">Alertas preventivos</div>
+          <div class="f-desc">
+            Notificações proativas para RH e gestores quando um colaborador
+            atinge limiares de risco, com sugestões de ação imediata.
+          </div>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="f-icon-wrap">🔐</div>
+          <div class="f-title">Privacidade total LGPD</div>
+          <div class="f-desc">
+            100% anônimo e em conformidade com LGPD. Dados individuais nunca são
+            expostos, apenas tendências agregadas são exibidas.
+          </div>
+        </div>
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="f-icon-wrap">🤝</div>
+          <div class="f-title">Integrações nativas</div>
+          <div class="f-desc">
+            Conecta com Slack, Microsoft Teams, Google Workspace e sistemas de
+            RH. Implantação em menos de 1 dia, sem equipe técnica.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how">
+      <div class="reveal" style="text-align: center; margin-bottom: 0">
+        <div class="section-eyebrow" style="justify-content: center">
+          Como Funciona
+        </div>
+        <h2 class="section-title" style="text-align: center">
+          Simples,<br /><span class="accent">rápido e seguro</span>
+        </h2>
+      </div>
+      <div class="how-grid">
+        <div class="how-step reveal reveal-delay-1">
+          <div class="how-num" style="--pct: 33%">1</div>
+          <h3>Conecte sua equipe</h3>
+          <p>
+            Integra com as ferramentas que sua empresa já usa: Slack, Teams,
+            e-mail. Instalação em menos de 1 dia, sem código.
+          </p>
+        </div>
+        <div class="how-step reveal reveal-delay-2">
+          <div class="how-num" style="--pct: 66%">2</div>
+          <h3>A IA analisa em tempo real</h3>
+          <p>
+            O W-1 monitora padrões de comportamento de forma anônima, mapeando o
+            clima emocional da equipe continuamente.
+          </p>
+        </div>
+        <div class="how-step reveal reveal-delay-3">
+          <div class="how-num" style="--pct: 99%">3</div>
+          <h3>Aja antes que seja tarde</h3>
+          <p>
+            Receba alertas, relatórios e recomendações precisas para intervir
+            antes que uma crise de burnout aconteça.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+      <div class="reveal" style="text-align: center; margin-bottom: 0">
+        <div class="section-eyebrow" style="justify-content: center">
+          Depoimentos
+        </div>
+        <h2 class="section-title" style="text-align: center">
+          Quem já usa o <span class="accent">WellBot</span> recomenda
+        </h2>
+      </div>
+      <div class="testi-marquee">
+        <div class="testi-track">
+          <div class="testi-card">
+            <div class="testi-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testi-quote">
+              Implantamos o WellBot em nossa sede de 320 pessoas em menos de um
+              dia. Em 3 meses o absenteísmo por afastamentos psicológicos caiu
+              54%. O ROI foi surpreendente. Não imagino mais gerir um time sem
+              essa ferramenta.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">
+                <img
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=CamilaSilva&backgroundColor=b6e3f4"
+                  alt="Camila Silva"
+                />
+              </div>
+              <div>
+                <div class="testi-name">Camila Silva</div>
+                <div class="testi-role">Head de RH</div>
+                <div class="testi-badge"><span>Votorantim</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testi-quote">
+              Como diretor de operações, sempre fui cético com soluções de
+              bem-estar. O WellBot mudou minha visão. O dashboard em tempo real
+              me dá visibilidade sobre o clima da equipe que eu nunca tive
+              antes. Essencial para 2026.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">
+                <img
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=RobertoMachado&backgroundColor=c0aede"
+                  alt="Roberto Machado"
+                />
+              </div>
+              <div>
+                <div class="testi-name">Roberto Machado</div>
+                <div class="testi-role">Diretor de Operações</div>
+                <div class="testi-badge"><span>TOTVS</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testi-quote">
+              A conformidade com a nova lei era minha maior preocupação. O
+              WellBot resolveu isso em horas. Os relatórios automáticos são
+              exatamente o que o regulador exige. Nossa área jurídica aprovou
+              sem ressalvas. Vale cada centavo.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">
+                <img
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=FernandaReis&backgroundColor=d1d4f9"
+                  alt="Fernanda Reis"
+                />
+              </div>
+              <div>
+                <div class="testi-name">Fernanda Reis</div>
+                <div class="testi-role">Chief People Officer</div>
+                <div class="testi-badge"><span>Magazine Luiza</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testi-quote">
+              Perdemos dois talentos sênior em um ano por burnout sem entender
+              os sinais. Com o WellBot passamos a agir antes que o problema
+              escale. Hoje o RH é estratégico, não só apagador de incêndios.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">
+                <img
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=MarceloOliveira&backgroundColor=ffd5dc"
+                  alt="Marcelo Oliveira"
+                />
+              </div>
+              <div>
+                <div class="testi-name">Marcelo Oliveira</div>
+                <div class="testi-role">VP de Pessoas</div>
+                <div class="testi-badge"><span>Ambev</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testi-quote">
+              A integração com o Teams levou 40 minutos. O suporte é excelente e
+              a plataforma entrega o que promete. Conseguimos reduzir em 38% os
+              afastamentos de curto prazo já no segundo trimestre de uso.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">
+                <img
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=BeatrizNunes&backgroundColor=b6e3f4"
+                  alt="Beatriz Nunes"
+                />
+              </div>
+              <div>
+                <div class="testi-name">Beatriz Nunes</div>
+                <div class="testi-role">CHRO</div>
+                <div class="testi-badge"><span>Embraer</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testi-quote">
+              Apresentei o WellBot para o conselho como parte da estratégia ESG.
+              A reação foi imediata. Implementamos em três unidades e o impacto
+              nos índices de engajamento foi visível em 60 dias.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">
+                <img
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=ThiagoCarvalho&backgroundColor=c0aede"
+                  alt="Thiago Carvalho"
+                />
+              </div>
+              <div>
+                <div class="testi-name">Thiago Carvalho</div>
+                <div class="testi-role">CEO</div>
+                <div class="testi-badge"><span>Itaú BBA</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testi-quote">
+              Trabalhamos com 1.200 colaboradores em turnos rotativos. Monitorar
+              bem-estar manualmente era impossível. O WellBot automatizou tudo e
+              hoje temos dados reais para tomar decisão com segurança.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">
+                <img
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=JulianaAssis&backgroundColor=d1d4f9"
+                  alt="Juliana Assis"
+                />
+              </div>
+              <div>
+                <div class="testi-name">Juliana Assis</div>
+                <div class="testi-role">Gerente de Bem-Estar</div>
+                <div class="testi-badge"><span>Vale</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- duplicate for seamless loop -->
+          <div class="testi-card">
+            <div class="testi-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testi-quote">
+              Implantamos o WellBot em nossa sede de 320 pessoas em menos de um
+              dia. Em 3 meses o absenteísmo por afastamentos psicológicos caiu
+              54%. O ROI foi surpreendente. Não imagino mais gerir um time sem
+              essa ferramenta.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">
+                <img
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=CamilaSilva&backgroundColor=b6e3f4"
+                  alt="Camila Silva"
+                />
+              </div>
+              <div>
+                <div class="testi-name">Camila Silva</div>
+                <div class="testi-role">Head de RH</div>
+                <div class="testi-badge"><span>Votorantim</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testi-quote">
+              Como diretor de operações, sempre fui cético com soluções de
+              bem-estar. O WellBot mudou minha visão. O dashboard em tempo real
+              me dá visibilidade sobre o clima da equipe que eu nunca tive
+              antes. Essencial para 2026.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">
+                <img
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=RobertoMachado&backgroundColor=c0aede"
+                  alt="Roberto Machado"
+                />
+              </div>
+              <div>
+                <div class="testi-name">Roberto Machado</div>
+                <div class="testi-role">Diretor de Operações</div>
+                <div class="testi-badge"><span>TOTVS</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testi-quote">
+              A conformidade com a nova lei era minha maior preocupação. O
+              WellBot resolveu isso em horas. Os relatórios automáticos são
+              exatamente o que o regulador exige. Nossa área jurídica aprovou
+              sem ressalvas. Vale cada centavo.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">
+                <img
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=FernandaReis&backgroundColor=d1d4f9"
+                  alt="Fernanda Reis"
+                />
+              </div>
+              <div>
+                <div class="testi-name">Fernanda Reis</div>
+                <div class="testi-role">Chief People Officer</div>
+                <div class="testi-badge"><span>Magazine Luiza</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testi-quote">
+              Perdemos dois talentos sênior em um ano por burnout sem entender
+              os sinais. Com o WellBot passamos a agir antes que o problema
+              escale. Hoje o RH é estratégico, não só apagador de incêndios.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">
+                <img
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=MarceloOliveira&backgroundColor=ffd5dc"
+                  alt="Marcelo Oliveira"
+                />
+              </div>
+              <div>
+                <div class="testi-name">Marcelo Oliveira</div>
+                <div class="testi-role">VP de Pessoas</div>
+                <div class="testi-badge"><span>Ambev</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testi-quote">
+              A integração com o Teams levou 40 minutos. O suporte é excelente e
+              a plataforma entrega o que promete. Conseguimos reduzir em 38% os
+              afastamentos de curto prazo já no segundo trimestre de uso.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">
+                <img
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=BeatrizNunes&backgroundColor=b6e3f4"
+                  alt="Beatriz Nunes"
+                />
+              </div>
+              <div>
+                <div class="testi-name">Beatriz Nunes</div>
+                <div class="testi-role">CHRO</div>
+                <div class="testi-badge"><span>Embraer</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testi-quote">
+              Apresentei o WellBot para o conselho como parte da estratégia ESG.
+              A reação foi imediata. Implementamos em três unidades e o impacto
+              nos índices de engajamento foi visível em 60 dias.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">
+                <img
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=ThiagoCarvalho&backgroundColor=c0aede"
+                  alt="Thiago Carvalho"
+                />
+              </div>
+              <div>
+                <div class="testi-name">Thiago Carvalho</div>
+                <div class="testi-role">CEO</div>
+                <div class="testi-badge"><span>Itaú BBA</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testi-quote">
+              Trabalhamos com 1.200 colaboradores em turnos rotativos. Monitorar
+              bem-estar manualmente era impossível. O WellBot automatizou tudo e
+              hoje temos dados reais para tomar decisão com segurança.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">
+                <img
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=JulianaAssis&backgroundColor=d1d4f9"
+                  alt="Juliana Assis"
+                />
+              </div>
+              <div>
+                <div class="testi-name">Juliana Assis</div>
+                <div class="testi-role">Gerente de Bem-Estar</div>
+                <div class="testi-badge"><span>Vale</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing">
+      <div class="pricing-header reveal">
+        <div class="section-eyebrow" style="justify-content: center">
+          Planos
+        </div>
+        <h2 class="section-title">
+          Simples, <span class="accent">transparente</span> e justo
+        </h2>
+        <p class="section-sub" style="margin: 0 auto">
+          Sem surpresas, sem letras miúdas. Cancele quando quiser.
+        </p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card reveal reveal-delay-1">
+          <div class="plan-tier">Starter</div>
+          <div class="plan-price-wrap">
+            <span class="plan-price-cur">R$</span>
+            <span class="plan-price">299</span>
+          </div>
+          <div class="plan-period">por mês · até 50 colaboradores</div>
+          <div class="plan-divider"></div>
+          <ul class="plan-features">
+            <li>Dashboard básico de bem-estar</li>
+            <li>Relatório mensal automático</li>
+            <li>Alertas de risco por e-mail</li>
+            <li>Suporte via chat</li>
+          </ul>
+          <button class="plan-btn plan-btn-outline" onclick="openDemo()">
+            Começar grátis
+          </button>
+        </div>
+        <div class="price-card featured reveal reveal-delay-2">
+          <div class="plan-tier">Business</div>
+          <div class="plan-price-wrap">
+            <span class="plan-price-cur">R$</span>
+            <span class="plan-price">799</span>
+          </div>
+          <div class="plan-period">por mês · até 250 colaboradores</div>
+          <div class="plan-divider"></div>
+          <ul class="plan-features">
+            <li>Tudo do Starter</li>
+            <li>Análise emocional avançada com IA</li>
+            <li>Relatórios de compliance 2026</li>
+            <li>Dashboard por time e departamento</li>
+            <li>Integrações Slack e Teams</li>
+            <li>Suporte prioritário 24/7</li>
+          </ul>
+          <button class="plan-btn plan-btn-filled" onclick="openDemo()">
+            Assinar agora
+          </button>
+        </div>
+        <div class="price-card reveal reveal-delay-3">
+          <div class="plan-tier">Enterprise</div>
+          <div class="plan-price-wrap">
+            <span class="plan-price" style="font-size: 2rem">Custom</span>
+          </div>
+          <div class="plan-period">colaboradores ilimitados</div>
+          <div class="plan-divider"></div>
+          <ul class="plan-features">
+            <li>Tudo do Business</li>
+            <li>Modelo de IA personalizado</li>
+            <li>SLA 99.99% de uptime</li>
+            <li>Onboarding dedicado</li>
+            <li>API completa e webhooks</li>
+          </ul>
+          <button class="plan-btn plan-btn-outline" onclick="openDemo()">
+            Falar com vendas
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section id="cta-final">
+      <div class="cta-card reveal">
+        <div
+          class="section-eyebrow"
+          style="justify-content: center; margin-bottom: 24px"
+        >
+          Comece hoje
+        </div>
+        <h2>
+          Sua equipe merece<br />cuidado <span class="grad-text">real</span>
+        </h2>
+        <p>
+          Implante em menos de um dia. Sem complexidade técnica.<br />Conformidade
+          garantida com a lei de 2026.
+        </p>
+        <div class="hero-btns">
+          <button class="btn-primary" onclick="openDemo()">
+            Começar grátis por 14 dias
+          </button>
+          <button class="btn-outline btn-sm" onclick="openDemo()">
+            Agendar demo
+          </button>
+        </div>
+        <p
+          style="
+            font-size: 0.75rem;
+            color: var(--muted);
+            margin-top: 20px;
+            margin-bottom: 0;
+          "
+        >
+          Sem cartão de crédito · Cancele quando quiser · Dados protegidos LGPD
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="margin-bottom: 16px">
+            <div class="logo-icon">W</div>
+            WellBot
+          </div>
+          <p>
+            Plataforma de saúde mental corporativa com IA. Em conformidade com a
+            Lei de Saúde Mental 2026 e LGPD.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Produto</h4>
+          <a href="#">Recursos</a>
+          <a href="#">Integrações</a>
+          <a href="#">Segurança</a>
+          <a href="#">Preços</a>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <a href="#">Sobre nós</a>
+          <a href="#">Blog</a>
+          <a href="#">Parceiros</a>
+          <a href="#">Carreiras</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacidade</a>
+          <a href="#">Termos de uso</a>
+          <a href="#">LGPD</a>
+          <a href="#">Compliance</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 WellBot Tecnologia Ltda. Todos os direitos reservados.</p>
+        <div class="footer-badges">
+          <span class="footer-badge">LGPD</span>
+          <span class="footer-badge">ISO 27001</span>
+          <span class="footer-badge">SOC 2</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- DEMO MODAL -->
+    <div
+      id="demo-modal"
+      class="modal-overlay"
+      onclick="if (event.target === this) this.classList.remove('active');"
+    >
+      <div class="modal-card">
+        <button
+          class="modal-close"
+          onclick="
+            document.getElementById('demo-modal').classList.remove('active')
+          "
+        >
+          &times;
+        </button>
+        <div class="modal-header">
+          <div class="section-eyebrow" style="justify-content: center">
+            Demo gratuita
+          </div>
+          <h3>Comece a cuidar da sua equipe</h3>
+          <p>Preencha os dados e entramos em contato em até 24 h.</p>
+        </div>
+        <form
+          action="https://formsubmit.co/marianogabriel2001@gmail.com"
+          method="POST"
+        >
+          <input
+            type="hidden"
+            name="_subject"
+            value="Nova solicitação de demo — WellBot"
+          />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_next" value="./wellbot.html" />
+          <div class="form-row">
+            <input
+              type="text"
+              name="nome"
+              placeholder="Nome completo"
+              required
+            />
+          </div>
+          <div class="form-row">
+            <input
+              type="email"
+              name="email"
+              placeholder="E-mail corporativo"
+              required
+            />
+          </div>
+          <div class="form-row two-col">
+            <input type="text" name="empresa" placeholder="Empresa" required />
+            <select name="colaboradores" required>
+              <option value="" disabled selected>Colaboradores</option>
+              <option value="ate-50">Até 50</option>
+              <option value="51-250">51 — 250</option>
+              <option value="251-1000">251 — 1.000</option>
+              <option value="1000+">Mais de 1.000</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <input
+              type="tel"
+              name="telefone"
+              placeholder="Telefone (opcional)"
+            />
+          </div>
+          <button
+            type="submit"
+            class="btn-primary"
+            style="width: 100%; margin-top: 8px"
+          >
+            Solicitar demo gratuita
+          </button>
+          <p class="form-note">
+            Sem compromisso · Resposta em até 24 h · Dados protegidos
+          </p>
+        </form>
+      </div>
+    </div>
+
+    <script src="wellbot.js"></script>
+  </body>
+</html>

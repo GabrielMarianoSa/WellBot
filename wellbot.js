@@ -1,29 +1,36 @@
-﻿//  CUSTOM CURSOR — mix-blend-mode difference
+﻿//  CUSTOM CURSOR — bolinha + círculo grande
 const cursorDot = document.getElementById("cursor-dot");
+const cursorRing = document.getElementById("cursor-ring");
 let mx = window.innerWidth / 2,
   my = window.innerHeight / 2,
-  dx = mx,
-  dy = my;
+  rx = mx,
+  ry = my;
 
 document.addEventListener("mousemove", (e) => {
   mx = e.clientX;
   my = e.clientY;
+  if (cursorDot) {
+    cursorDot.style.left = mx + "px";
+    cursorDot.style.top = my + "px";
+  }
 });
 document.addEventListener("mouseleave", () => {
   if (cursorDot) cursorDot.style.opacity = "0";
+  if (cursorRing) cursorRing.style.opacity = "0";
 });
 document.addEventListener("mouseenter", () => {
   if (cursorDot) cursorDot.style.opacity = "1";
+  if (cursorRing) cursorRing.style.opacity = "";
 });
 
-(function animCursor() {
-  dx += (mx - dx) * 0.15;
-  dy += (my - dy) * 0.15;
-  if (cursorDot) {
-    cursorDot.style.left = dx + "px";
-    cursorDot.style.top = dy + "px";
+(function animateRing() {
+  rx += (mx - rx) * 0.09;
+  ry += (my - ry) * 0.09;
+  if (cursorRing) {
+    cursorRing.style.left = rx + "px";
+    cursorRing.style.top = ry + "px";
   }
-  requestAnimationFrame(animCursor);
+  requestAnimationFrame(animateRing);
 })();
 
 //  DEMO MODAL
